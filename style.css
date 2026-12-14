@@ -572,9 +572,7 @@ em {
 /* ---------- 9. HORIZONTAL MOVING GALLERY ---------- */
 
 
-.gallery section-pad {
-    width: 100%;
-}
+
 .gallery {
     background: var(--ivory);
 }
